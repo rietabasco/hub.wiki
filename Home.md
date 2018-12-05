@@ -4,6 +4,7 @@ Comenzar con GIT
 
 - https://www.youtube.com/watch?v=RRegIKu-z3k
 - https://help.github.com/articles/set-up-git/
+- https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 
 Comenzar con Rails
