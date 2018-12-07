@@ -16,3 +16,7 @@ Documentacion Divise (Gema para inicio de Sesion)
 Editar Divise
 - https://www.youtube.com/watch?v=iojDxVeVEuY (cambian algunas cosas por la version)
 
+Heroku
+- https://devcenter.heroku.com/articles/getting-started-with-ruby
+- https://signup.heroku.com/dc
+
