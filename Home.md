@@ -11,4 +11,4 @@ Comenzar con Rails
 - https://guides.railsgirls.com/
 
 Documentacion Divise (Gema para inicio de Sesion)
-* https://github.com/plataformatec/devise
+- https://github.com/plataformatec/devise
