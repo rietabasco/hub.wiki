@@ -12,3 +12,7 @@ Comenzar con Rails
 
 Documentacion Divise (Gema para inicio de Sesion)
 - https://github.com/plataformatec/devise
+
+Editar Divise
+- https://www.youtube.com/watch?v=iojDxVeVEuY (cambian algunas cosas por la version)
+
