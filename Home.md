@@ -24,7 +24,9 @@ GitHub (bajar repositorio del Proyecto)
 1. git init 
 2. git remote add origin https://github.com/rietabasco/hub.git 
 3. git pull origin master
-** Hacer Cambios al Archivo**
+
+  Hacer Cambios al Archivo
+
 4. git add.
 5. git commit -m "agregando nombre"
 6. git push origin master
