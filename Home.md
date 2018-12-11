@@ -31,3 +31,6 @@ GitHub (bajar repositorio del Proyecto)
 5. git commit -m "agregando nombre"
 6. git push origin master
 
+7. git pull origin dev
+8. git checkout dev
+
