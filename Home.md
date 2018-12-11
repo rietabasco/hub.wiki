@@ -20,3 +20,8 @@ Heroku
 - https://devcenter.heroku.com/articles/getting-started-with-ruby
 - https://signup.heroku.com/dc
 
+GitHub (bajar repositorio del Proyecto)
+1. git init 
+2. git remote add origin https://github.com/rietabasco/hub.git 
+3. git pull origin master
+
