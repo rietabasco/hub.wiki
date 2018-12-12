@@ -34,3 +34,6 @@ GitHub (bajar repositorio del Proyecto)
 7. git pull origin dev
 8. git checkout dev
 
+Postgresql
+- https://code.i-harness.com/es/q/756e5a
+- https://www.howtoforge.com/tutorial/ruby-on-rails-ror-with-postgresql-on-ubuntu-16-04/
