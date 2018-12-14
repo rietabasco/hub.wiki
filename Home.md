@@ -38,9 +38,9 @@ Postgresql
 - https://code.i-harness.com/es/q/756e5a
 - https://www.howtoforge.com/tutorial/ruby-on-rails-ror-with-postgresql-on-ubuntu-16-04/
 
-Configurar Mailer Devise + Solucion de problemas
+Configurar Mailer Devise
 - https://gist.github.com/vparihar01/5205286
 - https://www.bogotobogo.com/RubyOnRails/RubyOnRails_Devise_Authentication_Sending_Confirmation_Email.php
-
+  + Solucion de problemas
 - https://stackoverflow.com/questions/9108460/undefined-local-variable-or-method-confirmed-at-for-user
 - https://stackoverflow.com/questions/29543113/netsmtpauthenticationerror-in-devisepasswordscontrollercreate-when-working
