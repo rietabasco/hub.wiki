@@ -44,3 +44,6 @@ Configurar Mailer Devise
   + Solucion de problemas
 - https://stackoverflow.com/questions/9108460/undefined-local-variable-or-method-confirmed-at-for-user
 - https://stackoverflow.com/questions/29543113/netsmtpauthenticationerror-in-devisepasswordscontrollercreate-when-working
+- https://stackoverflow.com/questions/16819801/rails-eoferror-end-of-file-reached-when-saving-a-devise-user
+ + Configuracion de Cuenta Google
+- https://kinsta.com/es/base-de-conocimiento/servidor-gratuito-smtp/#settings_saved
